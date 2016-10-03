@@ -1,3 +1,5 @@
+Kwon issue: Activating Lirc this was stops the Touchscreen to work
+
 # Lirc setup
 
 The easiest way to use lirc on the Raspberry Pi is to use the lirc_rpi module. By default this module used GPIO 18 as the input pin. Unfortunately this pin is not accessible in my case as I have the Kuman 3.5" display plugged on top of the Pi and that covers pin 18. Besides that there is another issue. The display plug also covers all 3.3V connectors. My solution to this is to use a GPIO as power supply for the IR diode.
