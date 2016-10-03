@@ -45,3 +45,37 @@ systtemctl daemon-reload
 systemctl enable setup_lirc_rpi
 reboot
 ```
+
+## Setup lircd.conf
+
+The remote codes need to be added int /etc/lirc/lircd.conf
+
+This can be done by creating the file with irrecord. I usually prefer to search for a predefined file.
+
+## Setup /etc/lirc/hardware.conf
+
+```
+# /etc/lirc/hardware.conf
+#
+# Arguments which will be used when launching lircd
+LIRCD_ARGS=""
+
+#Don't start lircmd even if there seems to be a good config file
+#START_LIRCMD=false
+
+#Don't start irexec, even if a good config file seems to exist.
+#START_IREXEC=false
+
+#Try to load appropriate kernel modules
+LOAD_MODULES=true
+
+# Run "lircd --driver=help" for a list of supported drivers.
+DRIVER=""
+# usually /dev/lirc0 is the correct setting for systems using udev
+DEVICE="/dev/lirc0"
+MODULES="lirc-rpi"
+
+# Default configuration files for your hardware if any
+LIRCD_CONF=""
+LIRCMD_CONF=""
+```
