@@ -1,5 +1,3 @@
-Kwon issue: Activating Lirc this was stops the Touchscreen to work
-
 # Lirc setup
 
 The easiest way to use lirc on the Raspberry Pi is to use the lirc_rpi module. By default this module used GPIO 18 as the input pin. Unfortunately this pin is not accessible in my case as I have the Kuman 3.5" display plugged on top of the Pi and that covers pin 18. Besides that there is another issue. The display plug also covers all 3.3V connectors. My solution to this is to use a GPIO as power supply for the IR diode.
@@ -17,6 +15,13 @@ Vs -> GPIO 12 (pin 31)
 To be able to use GPIO 12 as power supply it has to be configured in out mode and this has to be done before lirc_rpi is loaded. Unfortunately this is not that easy as lirc_rpi is loaded during boot due to it being enabled in config.txt.
 
 I solved this as follows:
+
+Edit /boot/config.txt
+```
+dtoverlay=lirc-rpi,gpio_in_pin=6,gpio_out_pin=16
+```
+
+Even though we are not using the gpio_out_pin as we are only receiving IT events, it is important to change the pin as the default pin is 17 and that is used by the display. Without changing it, the touch functionality of the display won't work properly.
 
 Create file /etc/init.d/setup_lirc_rpi
 ```
