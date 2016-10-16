@@ -18,7 +18,6 @@ Mopidy is used as the central component. Node Red flows are used to build the gl
 * Station Logos are displayed for Tunein stations
 
 ## Todos
-* Lirc support
 * Display current track position
 * Caching of playlists, tracklists and image links
 
