@@ -6,9 +6,11 @@ The easiest way to use lirc on the Raspberry Pi is to use the lirc_rpi module. B
 
 I simply used a TSOP 4038. This can be connect directly to the GPIO pins as follows
 
-Out Pin -> GPIO 6 (pin 32)
-Ground Pin -> Ground (pin 34)
-Vs -> GPIO 12 (pin 31)
+Pin TSOP | GPIO
+--------- | -------
+Out Pin | GPIO 6 (pin 32)
+Ground Pin | Ground (pin 34)
+Vs | GPIO 12 (pin 31)
 
 ## Setup GPIO and lirc_rpi
 
