@@ -8,9 +8,9 @@ I simply used a TSOP 4038. This can be connect directly to the GPIO pins as foll
 
 Pin TSOP | GPIO
 --------- | -------
-Out Pin | GPIO 6 (pin 32)
+Out Pin | GPIO 6 (pin 31)
 Ground Pin | Ground (pin 34)
-Vs | GPIO 12 (pin 31)
+Vs | GPIO 12 (pin 32)
 
 ## Setup GPIO and lirc_rpi
 
