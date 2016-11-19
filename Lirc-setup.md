@@ -25,7 +25,7 @@ dtoverlay=lirc-rpi,gpio_in_pin=6,gpio_out_pin=16
 
 Even though we are not using the gpio_out_pin as we are only receiving IR events, it is important to change the pin as the default pin is 17 and that is used by the display. Without changing it, the touch functionality of the display won't work properly.
 
-Create file /etc/init.d/setup_lirc_rpi
+Create file /home/pi/setup_lirc_rpi
 ```
 modprobe -r lirc-rpi
 gpio -g mode 12 out
