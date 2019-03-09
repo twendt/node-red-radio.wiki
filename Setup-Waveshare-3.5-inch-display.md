@@ -6,12 +6,8 @@ The driver for this display is not included in Raspbian Jessie.
 
 ## Install driver
 
-Download it from the [Waveshare Wiki](http://www.waveshare.com/wiki/3.5inch_RPi_LCD_(A))
-
-Now run the following commands
-
 ```bash
-tar xvf LCD-show-YYMMDD.tar.gz
+git clone https://github.com/waveshare/LCD-show.git
 cd LCD-show/
 ./LCD35-show 180
 ```
